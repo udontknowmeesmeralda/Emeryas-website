@@ -1,259 +1,266 @@
 const products = [
   {
-    id: 'p1',
+    id: 'pj-necklace',
     name: 'Luna Pearl Necklace',
     category: 'pearl',
-    type: 'Necklaces',
-    price: 129,
-    image:
-      'https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=80',
-    description:
-      'A layered freshwater pearl necklace with gold clasp accents for an elegant day-to-evening look.',
+    type: 'Necklace',
+    price: 55,
+    image: 'images/pearl-necklace.svg',
+    description: 'Hand-strung pearls with a soft gold clasp for elegant layering.',
   },
   {
-    id: 'p2',
-    name: 'Aurelia Bracelet',
+    id: 'pj-bracelet',
+    name: 'Opal Pearl Bracelet',
     category: 'pearl',
-    type: 'Bracelets',
-    price: 89,
-    image:
-      'https://images.unsplash.com/photo-1635767798638-3e25273a8236?auto=format&fit=crop&w=900&q=80',
-    description:
-      'Hand-strung pearls paired with silver highlights, crafted for refined minimal styling.',
+    type: 'Bracelet',
+    price: 36,
+    image: 'images/pearl-bracelet.svg',
+    description: 'Minimal pearl bracelet with silver accent loops and adjustable fit.',
   },
   {
-    id: 'p3',
-    name: 'Serene Waist Chain',
+    id: 'pj-waist',
+    name: 'Halo Waist Chain',
     category: 'pearl',
-    type: 'Waist Chains',
-    price: 99,
-    image:
-      'https://images.unsplash.com/photo-1588444837495-c6cfeb53f32d?auto=format&fit=crop&w=900&q=80',
-    description:
-      'A delicate pearl waist chain designed to contour gracefully over dresses and resortwear.',
+    type: 'Waist Chain',
+    price: 40,
+    image: 'images/pearl-waistchain.svg',
+    description: 'Delicate handcrafted waist chain designed for luxury resort looks.',
   },
   {
-    id: 'p4',
-    name: 'Ivory Anklet',
+    id: 'pj-anklet',
+    name: 'Iris Pearl Anklet',
     category: 'pearl',
-    type: 'Anklets',
-    price: 59,
-    image:
-      'https://images.unsplash.com/photo-1603974372039-adc49044b6bd?auto=format&fit=crop&w=900&q=80',
-    description:
-      'Minimal handmade pearl anklet with adjustable clasp and subtle gold hardware.',
+    type: 'Anklet',
+    price: 30,
+    image: 'images/pearl-anklet.svg',
+    description: 'Classic pearl anklet with polished hardware for a clean finish.',
   },
   {
-    id: 'c1',
+    id: 'cc-crop',
     name: 'Soleil Crochet Crop Top',
     category: 'crochet',
-    type: 'Crop Tops',
-    price: 75,
-    image:
-      'https://images.unsplash.com/photo-1618244972963-dbad68f6d8f4?auto=format&fit=crop&w=900&q=80',
-    description:
-      'A breathable handmade crochet crop top in soft neutral tones for elevated summer style.',
+    type: 'Crop Top',
+    price: 45,
+    image: 'images/crochet-croptop.svg',
+    description: 'Breathable handmade crop top in elegant neutral tones.',
   },
   {
-    id: 'c2',
-    name: 'Noir Crochet Cardigan',
+    id: 'cc-cardigan',
+    name: 'Noir Openwork Cardigan',
     category: 'crochet',
-    type: 'Cardigans',
-    price: 145,
-    image:
-      'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80',
-    description:
-      'Oversized black crochet cardigan with premium yarn and intricate openwork pattern.',
+    type: 'Cardigan',
+    price: 110,
+    image: 'images/crochet-cardigan.svg',
+    description: 'Premium longline cardigan with textured crochet detailing.',
   },
   {
-    id: 'c3',
-    name: 'Pearl Stitch Shorts',
+    id: 'cc-shorts',
+    name: 'Cloud Stitch Shorts',
     category: 'crochet',
     type: 'Shorts',
-    price: 82,
-    image:
-      'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80',
-    description:
-      'High-waisted handmade crochet shorts, lined for comfort and designed for chic leisure.',
+    price: 24,
+    image: 'images/crochet-shorts.svg',
+    description: 'Comfortable handmade shorts with soft lining for daily wear.',
   },
   {
-    id: 'c4',
-    name: 'Étoile Tote Bag',
+    id: 'cc-tote',
+    name: 'Étoile Crochet Tote',
     category: 'crochet',
-    type: 'Tote Bags',
-    price: 68,
-    image:
-      'https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=900&q=80',
-    description:
-      'Structured crochet tote with reinforced handles and soft metallic detailing.',
+    type: 'Tote Bag',
+    price: 38,
+    image: 'images/crochet-tote.svg',
+    description: 'Structured tote with reinforced handles and luxury minimalist silhouette.',
   },
   {
-    id: 'c5',
-    name: 'Silk Loop Scrunchies',
+    id: 'cc-scrunchie',
+    name: 'Silk Loop Scrunchie Set',
     category: 'crochet',
     type: 'Scrunchies',
-    price: 28,
-    image:
-      'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80',
-    description:
-      'Set of handmade crochet scrunchies in white, black, and champagne gold tones.',
+    price: 12,
+    image: 'images/crochet-scrunchie.svg',
+    description: 'Soft handcrafted scrunchies in black, white, and gold-inspired tones.',
   },
   {
-    id: 'c6',
-    name: 'Moonlight Leg Warmers',
+    id: 'cc-warmers',
+    name: 'Moonlight Warmers',
     category: 'crochet',
-    type: 'Leg Warmers',
-    price: 56,
-    image:
-      'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80',
-    description:
-      'Soft handcrafted leg warmers with ribbed cuffs for a cozy-luxe silhouette.',
+    type: 'Leg / Elbow Warmers',
+    price: 30,
+    image: 'images/crochet-warmers.svg',
+    description: 'Multi-wear warmers designed to style as leg or elbow accessories.',
+  },
+  {
+    id: 'cc-blanket',
+    name: 'Auric Crochet Throw',
+    category: 'crochet',
+    type: 'Blanket / Tape',
+    price: 120,
+    image: 'images/crochet-blanket.svg',
+    description: 'Statement handmade crochet blanket/tape piece for luxe interiors.',
   },
 ];
 
-const state = {
+const appState = {
   cart: JSON.parse(localStorage.getItem('emeryas-cart') || '[]'),
 };
 
-const currency = new Intl.NumberFormat('en-CA', {
+const money = new Intl.NumberFormat('en-CA', {
   style: 'currency',
   currency: 'CAD',
 });
 
-function saveCart() {
-  localStorage.setItem('emeryas-cart', JSON.stringify(state.cart));
+function byId(id) {
+  return document.getElementById(id);
 }
 
-function getProductById(id) {
-  return products.find((product) => product.id === id);
+function getProduct(productId) {
+  return products.find((product) => product.id === productId);
+}
+
+function saveCart() {
+  localStorage.setItem('emeryas-cart', JSON.stringify(appState.cart));
 }
 
 function addToCart(productId) {
-  const existing = state.cart.find((item) => item.id === productId);
-  if (existing) {
-    existing.qty += 1;
+  const item = appState.cart.find((entry) => entry.id === productId);
+  if (item) {
+    item.qty += 1;
   } else {
-    state.cart.push({ id: productId, qty: 1 });
+    appState.cart.push({ id: productId, qty: 1 });
   }
   saveCart();
   renderCart();
 }
 
 function removeFromCart(productId) {
-  state.cart = state.cart.filter((item) => item.id !== productId);
+  appState.cart = appState.cart.filter((entry) => entry.id !== productId);
   saveCart();
   renderCart();
 }
 
-function cartTotal() {
-  return state.cart.reduce((sum, item) => {
-    const product = getProductById(item.id);
-    return product ? sum + product.price * item.qty : sum;
+function getCartTotal() {
+  return appState.cart.reduce((total, item) => {
+    const product = getProduct(item.id);
+    if (!product) {
+      return total;
+    }
+    return total + product.price * item.qty;
   }, 0);
 }
 
-function productCardTemplate(product) {
+function productCard(product) {
   return `
     <article class="product-card">
       <img src="${product.image}" alt="${product.name}" />
-      <div class="product-info">
-        <p class="tagline">${product.type}</p>
+      <div class="product-body">
+        <p class="type-label">${product.type}</p>
         <h3>${product.name}</h3>
-        <p class="price">${currency.format(product.price)}</p>
-        <div class="product-actions">
-          <a class="link-btn" href="product.html?id=${product.id}">View Detail</a>
-          <button class="btn btn-primary" data-add="${product.id}">Add to Cart</button>
+        <p class="price">${money.format(product.price)}</p>
+        <div class="card-actions">
+          <a class="link-btn" href="product.html?id=${product.id}">View Details</a>
+          <button class="btn btn-gold" data-add="${product.id}">Add to Cart</button>
         </div>
       </div>
     </article>
   `;
 }
 
-function renderProducts() {
-  const pearlContainer = document.getElementById('pearlProducts');
-  const crochetContainer = document.getElementById('crochetProducts');
-  const featuredContainer = document.getElementById('featuredProducts');
-
-  if (pearlContainer) {
-    pearlContainer.innerHTML = products
-      .filter((product) => product.category === 'pearl')
-      .map(productCardTemplate)
-      .join('');
-  }
-
-  if (crochetContainer) {
-    crochetContainer.innerHTML = products
-      .filter((product) => product.category === 'crochet')
-      .map(productCardTemplate)
-      .join('');
-  }
-
-  if (featuredContainer) {
-    featuredContainer.innerHTML = products.slice(0, 4).map(productCardTemplate).join('');
-  }
-
+function bindAddButtons() {
   document.querySelectorAll('[data-add]').forEach((button) => {
-    button.addEventListener('click', () => addToCart(button.dataset.add));
+    button.addEventListener('click', () => {
+      addToCart(button.dataset.add);
+    });
   });
 }
 
+function renderHomeProducts() {
+  const featured = byId('featuredProducts');
+  if (!featured) {
+    return;
+  }
+
+  featured.innerHTML = products.slice(0, 4).map(productCard).join('');
+  bindAddButtons();
+}
+
+function renderProductLists() {
+  const pearlRoot = byId('pearlProducts');
+  const crochetRoot = byId('crochetProducts');
+
+  if (!pearlRoot || !crochetRoot) {
+    return;
+  }
+
+  pearlRoot.innerHTML = products
+    .filter((product) => product.category === 'pearl')
+    .map(productCard)
+    .join('');
+
+  crochetRoot.innerHTML = products
+    .filter((product) => product.category === 'crochet')
+    .map(productCard)
+    .join('');
+
+  bindAddButtons();
+}
+
 function renderProductDetail() {
-  const detailContainer = document.getElementById('productDetail');
-  if (!detailContainer) {
+  const root = byId('productDetail');
+  if (!root) {
     return;
   }
 
   const params = new URLSearchParams(window.location.search);
-  const id = params.get('id');
-  const product = getProductById(id) || products[0];
+  const productId = params.get('id');
+  const product = getProduct(productId) || products[0];
 
-  detailContainer.innerHTML = `
+  root.innerHTML = `
     <img src="${product.image}" alt="${product.name}" />
     <div>
-      <p class="tagline">${product.category} / ${product.type}</p>
+      <p class="eyebrow">${product.category} / ${product.type}</p>
       <h1>${product.name}</h1>
-      <p class="price">${currency.format(product.price)}</p>
+      <p class="price">${money.format(product.price)}</p>
       <div class="meta">
         <span>Handmade</span>
         <span>Luxury</span>
         <span>Small Batch</span>
       </div>
       <p>${product.description}</p>
-      <button class="btn btn-primary" id="detailAddCart">Add to Cart</button>
+      <button class="btn btn-gold" id="detailAddButton">Add to Cart</button>
     </div>
   `;
 
-  const addButton = document.getElementById('detailAddCart');
+  const addButton = byId('detailAddButton');
   if (addButton) {
     addButton.addEventListener('click', () => addToCart(product.id));
   }
 }
 
 function renderCart() {
-  const cartItems = document.getElementById('cartItems');
-  const cartCount = document.getElementById('cartCount');
-  const cartTotalElement = document.getElementById('cartTotal');
+  const list = byId('cartItems');
+  const total = byId('cartTotal');
+  const count = byId('cartCount');
 
-  if (!cartItems || !cartCount || !cartTotalElement) {
+  if (!list || !total || !count) {
     return;
   }
 
-  const count = state.cart.reduce((total, item) => total + item.qty, 0);
-  cartCount.textContent = count;
+  const itemCount = appState.cart.reduce((sum, item) => sum + item.qty, 0);
+  count.textContent = String(itemCount);
 
-  if (state.cart.length === 0) {
-    cartItems.innerHTML = '<p>Your cart is empty.</p>';
+  if (appState.cart.length === 0) {
+    list.innerHTML = '<p>Your cart is empty.</p>';
   } else {
-    cartItems.innerHTML = state.cart
+    list.innerHTML = appState.cart
       .map((item) => {
-        const product = getProductById(item.id);
+        const product = getProduct(item.id);
         if (!product) {
           return '';
         }
         return `
           <article class="cart-item">
             <h4>${product.name}</h4>
-            <p>${currency.format(product.price)} × ${item.qty}</p>
+            <p>${money.format(product.price)} × ${item.qty}</p>
             <button class="link-btn" data-remove="${item.id}">Remove</button>
           </article>
         `;
@@ -261,7 +268,7 @@ function renderCart() {
       .join('');
   }
 
-  cartTotalElement.textContent = currency.format(cartTotal());
+  total.textContent = money.format(getCartTotal());
 
   document.querySelectorAll('[data-remove]').forEach((button) => {
     button.addEventListener('click', () => removeFromCart(button.dataset.remove));
@@ -269,48 +276,64 @@ function renderCart() {
 }
 
 function setupCartPanel() {
-  const panel = document.getElementById('cartPanel');
-  const openButton = document.getElementById('cartToggle');
-  const closeButton = document.getElementById('closeCart');
+  const panel = byId('cartPanel');
+  const open = byId('cartToggle');
+  const close = byId('closeCart');
 
-  if (!panel || !openButton || !closeButton) {
+  if (!panel || !open || !close) {
     return;
   }
 
-  openButton.addEventListener('click', () => {
+  open.addEventListener('click', () => {
     panel.classList.add('open');
     panel.setAttribute('aria-hidden', 'false');
   });
 
-  closeButton.addEventListener('click', () => {
+  close.addEventListener('click', () => {
     panel.classList.remove('open');
     panel.setAttribute('aria-hidden', 'true');
   });
 }
 
 function setupMobileMenu() {
-  const menuToggle = document.getElementById('menuToggle');
-  const navLinks = document.getElementById('navLinks');
+  const toggle = byId('menuToggle');
+  const nav = byId('navLinks');
 
-  if (!menuToggle || !navLinks) {
+  if (!toggle || !nav) {
     return;
   }
 
-  menuToggle.addEventListener('click', () => {
-    navLinks.classList.toggle('show');
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('show');
   });
 }
 
-function setYear() {
-  const yearElement = document.getElementById('year');
-  if (yearElement) {
-    yearElement.textContent = new Date().getFullYear();
+function setFooterYear() {
+  const year = byId('year');
+  if (year) {
+    year.textContent = new Date().getFullYear();
   }
 }
 
-renderProducts();
-renderProductDetail();
-renderCart();
-setupCartPanel();
-setupMobileMenu();
-setYear();
+function initPage() {
+  const page = document.body.dataset.page;
+
+  if (page === 'home') {
+    renderHomeProducts();
+  }
+
+  if (page === 'products') {
+    renderProductLists();
+  }
+
+  if (page === 'product') {
+    renderProductDetail();
+  }
+
+  renderCart();
+  setupCartPanel();
+  setupMobileMenu();
+  setFooterYear();
+}
+
+initPage();

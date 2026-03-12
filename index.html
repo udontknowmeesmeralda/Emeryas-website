@@ -4,6 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Emeryas | Handmade Luxury</title>
+    <meta
+      name="description"
+      content="Emeryas is a handmade luxury brand featuring pearl jewelry and crochet fashion in elegant minimal style."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,65 +16,64 @@
     />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body data-page="home">
     <header class="site-header">
-      <nav class="container nav-bar">
-        <a class="brand" href="index.html">EMERYAS</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="products.html">Products</a></li>
-          <li>
-            <button id="cartToggle" class="cart-btn" aria-label="Open cart">
-              Cart <span id="cartCount">0</span>
-            </button>
-          </li>
-        </ul>
-      </nav>
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Emeryas home">
+          <img src="images/logo-placeholder.svg" alt="Emeryas logo placeholder" class="brand-logo" />
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li>
+              <button id="cartToggle" class="cart-btn" aria-label="Open cart">
+                Cart <span id="cartCount">0</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
     <main>
       <section class="hero">
         <div class="container hero-content">
-          <p class="tagline">Luxury handmade jewelry & crochet fashion</p>
-          <h1>Wear art crafted by hand.</h1>
+          <p class="eyebrow">Luxury Handmade Brand</p>
+          <h1>EMERYAS</h1>
           <p>
-            Emeryas blends delicate pearl jewelry and timeless crochet pieces into a
-            curated luxury experience. Every stitch and every clasp is made to feel
-            personal, elegant, and unforgettable.
+            A modern e-commerce destination for elegant pearl jewelry and premium crochet fashion,
+            handcrafted in small batches with timeless detail.
           </p>
-          <a href="products.html" class="btn btn-primary">Explore Collection</a>
+          <div class="hero-actions">
+            <a href="products.html" class="btn btn-gold">Shop Collection</a>
+            <a href="products.html#pearl-jewelry" class="btn btn-outline">Pearl Jewelry</a>
+          </div>
         </div>
       </section>
 
-      <section class="container intro-grid">
-        <article class="intro-card">
-          <h2>Our Craft</h2>
-          <p>
-            From pearl necklaces to crochet cardigans, each piece is handmade with
-            intention and premium materials.
-          </p>
+      <section class="container value-grid">
+        <article>
+          <h2>Elegant Minimal Design</h2>
+          <p>Gold, white, black, and silver tones shape a refined shopping experience.</p>
         </article>
-        <article class="intro-card">
-          <h2>Signature Palette</h2>
-          <p>
-            Gold, white, black, and silver tones define our minimalist luxury aesthetic,
-            designed to elevate your everyday wardrobe.
-          </p>
+        <article>
+          <h2>Handmade Craft</h2>
+          <p>Every stitch, clasp, and finish is designed for comfort and elevated beauty.</p>
         </article>
-        <article class="intro-card">
-          <h2>Made for You</h2>
-          <p>
-            Small-batch collections ensure every Emeryas product feels rare, intimate,
-            and designed for self-expression.
-          </p>
+        <article>
+          <h2>Luxury Everyday Wear</h2>
+          <p>From delicate pearls to textured crochet silhouettes, Emeryas blends art with utility.</p>
         </article>
       </section>
 
-      <section class="container featured-section">
-        <div class="section-heading">
+      <section class="container section-block">
+        <div class="section-head">
           <h2>Featured Products</h2>
-          <a href="products.html">View all</a>
+          <a href="products.html">Browse all products</a>
         </div>
         <div class="product-grid" id="featuredProducts"></div>
       </section>
@@ -81,17 +84,15 @@
         <h2>Your Cart</h2>
         <button id="closeCart" aria-label="Close cart">✕</button>
       </div>
-      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-items" id="cartItems"></div>
       <div class="cart-footer">
         <p>Total: <strong id="cartTotal">CAD $0.00</strong></p>
-        <button class="btn btn-primary btn-full">Checkout</button>
+        <button class="btn btn-gold btn-full">Checkout</button>
       </div>
     </aside>
 
     <footer class="site-footer">
-      <div class="container footer-content">
-        <p>© <span id="year"></span> Emeryas. Handmade luxury for every season.</p>
-      </div>
+      <p>© <span id="year"></span> Emeryas — Handmade Luxury.</p>
     </footer>
 
     <script src="script.js"></script>
